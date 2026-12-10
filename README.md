@@ -71,4 +71,5 @@ La lista indica cuántas veces girar cada anillo, de izquierda a derecha. El ord
 
 - Barrus y Clark, *Teorema chino del resto* (sección 1.23), LibreTexts Español.
 - Python Software Foundation, *El tutorial de Python*, https://docs.python.org/es/3/tutorial/
-- Claude, asistente de IA (Anthropic): ayuda con el problema, la matemática y el código. https://claude.ai
+- Claude, asistente de IA (Anthropic): ayuda con el problema, la matemática y explicacion de ciertos errores y organizacion en cuanto el codigo se refiere
+- . https://claude.ai
